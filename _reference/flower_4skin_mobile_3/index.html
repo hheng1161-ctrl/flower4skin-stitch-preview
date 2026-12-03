@@ -1,0 +1,240 @@
+<!DOCTYPE html><html lang="zh-Hant" class="scroll-smooth"><head>
+<meta name="robots" content="noindex, nofollow">
+<!-- DS-D2-012: 手機／設計參考版，不公開、不建路由 -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>七脈輪探索操作狀態 | FLOWER 4SKIN – 手機版</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#FAF9F6',
+        'deep-forest-green': '#243D32',
+        'sage-green': '#A5B3A1',
+        'natural-linen': '#E2D9CB',
+        'rose-pink': '#CC3268',
+        'charcoal': '#30332F',
+        'forest-tint': '#334C40',
+        'forest-muted': '#4A6457',
+        'sage-tint': '#D8E7D3',
+        'sage-deep': '#3D4A3C',
+        'linen-soft': '#F1F1EE',
+        'linen-border': '#CEC5B8',
+        'light-primary': '#243D32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#334C40',
+        'light-on-primary-container': '#DAF8E7',
+        'light-secondary': '#A5B3A1',
+        'light-on-secondary': '#131E12',
+        'light-secondary-container': '#D8E7D3',
+        'light-on-secondary-container': '#131E12',
+        'light-accent': '#CC3268',
+        'light-on-accent': '#FFFFFF',
+        'light-surface': '#FAF9F6',
+        'light-on-surface': '#30332F',
+        'light-surface-container-low': '#F1F1EE',
+        'light-surface-container': '#E2D9CB',
+        'light-surface-container-high': '#EAE1D3',
+        'light-on-surface-variant': '#454843',
+        'light-outline': '#757873',
+        'light-outline-variant': '#CEC5B8',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '80px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'image-glide': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-glide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-glide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;family=Noto+Sans+TC:wght@400;500&amp;family=Noto+Serif+TC:wght@400;500;600&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    .font-display, .font-headline {
+      font-family: "Crimson Pro", "Noto Serif TC", serif;
+    }
+    .font-body, .font-title, .font-label {
+      font-family: "Commissioner", "Noto Sans TC", sans-serif;
+    }
+  </style>
+
+<style>
+/* DS-D2-015 預覽版：圖片不可取得時，顯示為標註內容的佔位框 */
+img { background:#EAEFE8; border:1px dashed #A9BB9F; border-radius:6px;
+      color:#4A5D48; font-size:11px; line-height:1.4; padding:8px; }
+</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-sage-tint selection:text-deep-forest-green overflow-x-hidden">
+<div style="position:sticky;top:0;z-index:9999;background:#2E4736;color:#F6F3ED;font:600 13px/1.6 &quot;Noto Sans TC&quot;,sans-serif;text-align:center;padding:8px 16px;">FLOWER 4SKIN 新版設計草稿預覽｜<span style="color:#E8C98A;">圖片素材尚未到位</span>｜尚未正式上線</div>
+
+  <div class="min-h-[884px] flex flex-col max-w-full overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Compact Mobile Header -->
+    <header class="sticky top-0 z-40 bg-warm-ivory/95 border-b border-light-outline-variant">
+      <div class="px-5 h-16 flex items-center justify-between gap-gutter-sm">
+        <a href="../../index.html" class="flex items-center gap-gutter-xs" aria-label="FLOWER 4SKIN 首頁">
+          <span class="w-2 h-2 rounded-full bg-rose-pink shrink-0" aria-hidden="true"></span>
+          <span class="font-display text-title-lg tracking-tight text-rose-pink" data-design-text-token="title-lg">FLOWER 4SKIN</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-xs">
+          <a href="../../products/index.html" aria-label="前往商城" class="inline-flex items-center justify-center min-h-[48px] px-3.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm">
+            <span data-design-text-token="label-sm">前往商城</span>
+          </a>
+
+          <a href="../../index.html" aria-label="開啟導覽選單" class="inline-flex items-center justify-center w-12 h-12 rounded-full text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-10 px-5 bg-light-surface flex flex-col gap-gutter-lg">
+
+      <header class="pb-6 border-b border-light-outline-variant flex flex-col gap-gutter-xs">
+        <span class="font-display italic text-body-md text-forest-muted" data-design-text-token="body-md">Chakra Exploration UI States</span>
+        <h1 class="font-display text-display-md-mobile text-light-on-surface" data-design-text-token="display-md-mobile">七脈輪探索操作狀態</h1>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+          保留既有 28 題問答計分與推薦邏輯，定義手機單手操作時的提示、同分／異常與重新開始確認狀態。
+        </p>
+      </header>
+
+      <!-- State 1: Unanswered Prompt -->
+      <section class="p-5 bg-light-surface-container-low rounded-sm border border-light-outline-variant flex flex-col gap-gutter-md">
+        <span class="font-mono text-mono-sm text-forest-muted tabular-nums" data-design-text-token="mono-sm">STATE 01 · VALIDATION</span>
+        <h2 class="font-display text-title-lg text-light-on-surface" data-design-text-token="title-lg">未選擇答案提示</h2>
+        <div role="alert" class="p-4 rounded-sm bg-natural-linen border border-rose-pink/40 flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-rose-pink shrink-0" aria-hidden="true">error_outline</span>
+          <p class="font-body text-body-sm text-light-on-surface text-pretty" data-design-text-token="body-sm">
+            請先選擇一個最貼近您目前感受的選項，再前往下一題。
+          </p>
+        </div>
+        <a href="../../scent/quiz/index.html" class="inline-flex items-center justify-center min-h-[48px] w-full px-5 rounded-full border border-light-primary text-light-primary font-body text-label-lg">
+          <span data-design-text-token="label-lg">前往手機互動問答頁</span>
+        </a>
+      </section>
+
+      <!-- State 2: Tie-Score / Fallback -->
+      <section class="p-5 bg-light-surface-container-low rounded-sm border border-light-outline-variant flex flex-col gap-gutter-md">
+        <span class="font-mono text-mono-sm text-forest-muted tabular-nums" data-design-text-token="mono-sm">STATE 02 · TIE / FALLBACK</span>
+        <h2 class="font-display text-title-lg text-light-on-surface" data-design-text-token="title-lg">結果同分或異常狀態</h2>
+        <div class="p-4 rounded-sm bg-light-surface border border-dashed border-forest-muted flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-sm text-forest-muted" data-design-text-token="label-sm">[同分／異常狀態結果佔位]</span>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            您的作答呈現多重平衡氣息，或目前暫時無法讀取推薦結果。請依既有推薦規則顯示並列結果，或重新開始探索。
+          </p>
+        </div>
+        <a href="../../scent/result/index.html" class="inline-flex items-center justify-center min-h-[48px] w-full px-5 rounded-full border border-light-primary text-light-primary font-body text-label-lg">
+          <span data-design-text-token="label-lg">前往手機探索結果頁</span>
+        </a>
+      </section>
+
+      <!-- State 3: Restart Confirmation -->
+      <section class="p-5 bg-natural-linen rounded-sm border border-linen-border flex flex-col gap-gutter-md">
+        <span class="font-mono text-mono-sm text-forest-muted tabular-nums" data-design-text-token="mono-sm">STATE 03 · CONFIRMATION</span>
+        <h2 class="font-display text-title-lg text-light-on-surface" data-design-text-token="title-lg">重新開始探索確認</h2>
+        <div class="p-4 rounded-sm bg-light-surface border border-light-outline-variant flex flex-col gap-gutter-md">
+          <p class="font-body text-body-sm text-light-on-surface text-pretty" data-design-text-token="body-sm">
+            確定要重新開始嗎？您目前已填寫的問答進度將會清除並回到第 1 題。
+          </p>
+          <div class="flex flex-col gap-gutter-sm">
+            <button type="button" class="min-h-[48px] w-full px-4 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+              <span data-design-text-token="label-lg">確認重新開始</span>
+            </button>
+            <button type="button" class="min-h-[48px] w-full px-4 rounded-full border border-light-outline-variant font-body text-label-lg text-light-on-surface">
+              <span data-design-text-token="label-lg">繼續作答</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+        註：七脈輪香氣探索為文化與生活風格探索體驗，非屬醫療或心理診斷工具；問答題庫與推薦邏輯保留原有系統設定。
+      </p>
+
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="bg-deep-forest-green text-warm-ivory py-10 px-5">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="inline-flex items-center self-start gap-gutter-xs bg-warm-ivory px-3.5 py-1.5 rounded-sm">
+          <span class="w-2 h-2 rounded-full bg-rose-pink" aria-hidden="true"></span>
+          <span class="font-display text-title-lg text-rose-pink" data-design-text-token="title-lg">FLOWER 4SKIN</span>
+        </div>
+        <p class="font-body text-body-sm text-sage-tint text-pretty" data-design-text-token="body-sm">
+          FLOWER 4SKIN 花草植萃
+        </p>
+        <a href="mailto:ifher31@gmail.com" class="inline-flex items-center min-h-[48px] font-body text-body-sm text-warm-ivory underline underline-offset-4 break-all">
+          <span data-design-text-token="body-sm">ifher31@gmail.com</span>
+        </a>
+        <p class="font-body text-body-sm text-warm-ivory/75" data-design-text-token="body-sm">
+          © 2026 FLOWER 4SKIN 版權所有
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+
+
+</body></html>
